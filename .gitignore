@@ -1,0 +1,6 @@
+private/
+proof/
+dist/
+.netlify/
+*.zip
+__pycache__/
